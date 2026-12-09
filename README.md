@@ -101,7 +101,7 @@ A modern, multi-tenant real estate property management platform with comprehensi
 
 ### Architecture
 
-- **VPS**: Ubuntu 24.04 at `194.164.151.202`
+- **VPS**: Ubuntu 24.04 at `YOUR_VPS_IP`
 - **Reverse Proxy**: Nginx
 - **Process Manager**: PM2 (v2.0.1+)
 - **Deployment Path**: `/opt/ddotsrealty`
@@ -111,7 +111,7 @@ A modern, multi-tenant real estate property management platform with comprehensi
 
 1. **SSH into VPS**
    ```bash
-   ssh user@194.164.151.202
+   ssh user@YOUR_VPS_IP
    ```
 
 2. **Run deployment script**
